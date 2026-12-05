@@ -1,0 +1,7 @@
+.property-img { height: 210px; object-fit: cover; }
+.property-card { transition: transform .15s ease, box-shadow .15s ease; }
+.property-card:hover { transform: translateY(-4px); box-shadow: 0 .5rem 1.25rem rgba(0,0,0,.15) !important; }
+.price-tag { color: #198754; font-weight: 700; font-size: 1.15rem; }
+.form-card { max-width: 560px; margin: 0 auto; }
+.form-card-wide { max-width: 720px; margin: 0 auto; }
+.edit-preview { max-height: 160px; border-radius: .5rem; }

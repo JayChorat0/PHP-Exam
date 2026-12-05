@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Property placeholder">
+<rect width="640" height="420" fill="#dfe7ee"/>
+<rect x="0" y="340" width="640" height="80" fill="#b9c7d3"/>
+<rect x="150" y="120" width="340" height="220" fill="#f8f9fa" stroke="#6c7a89" stroke-width="4"/>
+<polygon points="130,125 320,40 510,125" fill="#dc3545"/>
+<rect x="290" y="240" width="60" height="100" fill="#6c7a89"/>
+<rect x="185" y="170" width="70" height="60" fill="#9ec5fe" stroke="#6c7a89" stroke-width="3"/>
+<rect x="385" y="170" width="70" height="60" fill="#9ec5fe" stroke="#6c7a89" stroke-width="3"/>
+</svg>
